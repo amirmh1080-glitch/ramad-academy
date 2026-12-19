@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amirmh1080-glitch.github.io/ramad-academy/sitemap.xml
