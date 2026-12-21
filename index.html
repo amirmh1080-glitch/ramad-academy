@@ -82,8 +82,7 @@ body{overflow-x:hidden}
 .ramad-enroll{background:linear-gradient(135deg,#f1dfb3,#d4ad5d);color:#172236;font-weight:900}
 .back-top{position:fixed;right:22px;bottom:22px;z-index:49;border:0;background:#101a2b;color:#f2dfb0;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px)}
 .back-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
-.reveal-ready .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease-premium),transform .7s var(--ease-premium)}
-.reveal-ready .reveal.in-view{opacity:1;transform:none}
+.reveal-ready .reveal,.reveal-ready .reveal.in-view{opacity:1;transform:none;transition:none}
 :focus-visible{outline:3px solid #d8b66e!important;outline-offset:3px}
 @keyframes ramadRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 @keyframes ramadFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
